@@ -1,0 +1,62 @@
+[
+  {
+    "_id": "1",
+    "name": "The Gourmet Kitchen",
+    "details": "An upscale restaurant offering a fusion of French and Indian cuisines with a modern twist.",
+    "rating": 4
+  },
+  {
+    "_id": "2",
+    "name": "Burger Haven",
+    "details": "Casual diner specializing in gourmet burgers and loaded fries. Great for a quick bite.",
+    "rating": 4
+  },
+  {
+    "_id": "3",
+    "name": "Sushi Zen",
+    "details": "Authentic Japanese sushi bar with fresh sashimi and traditional rolls. Cozy ambiance.",
+    "rating": 4
+  },
+  {
+    "_id": "4",
+    "name": "Pasta Perfection",
+    "details": "Classic Italian dishes with homemade pasta and sauces. Family-friendly and cozy.",
+    "rating": 4
+  },
+  {
+    "_id": "5",
+    "name": "Spice Route",
+    "details": "Vibrant Indian restaurant offering rich curries and street food favorites. Vegan options available.",
+    "rating": 4
+  },
+  {
+    "_id": "6",
+    "name": "Taco Time",
+    "details": "Mexican fast-food joint known for its spicy tacos, burritos, and horchata.",
+    "rating": 4
+  },
+  {
+    "_id": "7",
+    "name": "Urban Thai",
+    "details": "Modern Thai restaurant with flavorful dishes, great presentation, and a lively atmosphere.",
+    "rating": 4
+  },
+  {
+    "_id": "8",
+    "name": "Bistro Bleu",
+    "details": "Chic French bistro serving fine wines, steak frites, and artisan cheeses.",
+    "rating": 4
+  },
+  {
+    "_id": "9",
+    "name": "Green Bowl",
+    "details": "Healthy eatery offering salads, smoothies, and grain bowls with organic ingredients.",
+    "rating": 4
+  },
+  {
+    "_id": "10",
+    "name": "Midnight Cravings",
+    "details": "Late-night spot with comfort food, milkshakes, and desserts. Open 24/7.",
+    "rating": 3
+    }
+]

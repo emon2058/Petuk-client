@@ -1,0 +1,154 @@
+[
+  {
+    "_id": 1,
+    "name": "Grilled Garlic Shrimp",
+    "recipe": "Juicy shrimp grilled in garlic butter and herbs, served with lemon wedges.",
+    "image": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092",
+    "category": "seafood",
+    "price": 18.99
+  },
+  {
+    "_id": 2,
+    "name": "Fish Tacos al Pastor",
+    "recipe": "Grilled white fish marinated in adobo, topped with pineapple salsa on corn tortillas.",
+    "image": "https://th.bing.com/th/id/OSK.e1ddbd72b1cb10bde2331dd5de877f13?w=80&h=80&c=7&o=6&cb=thwsc4&pid=SANGAM",
+    "category": "mexican",
+    "price": 12.5
+  },
+  {
+    "_id": 3,
+    "name": "Beef Burrito Supreme",
+    "recipe": "Flour tortilla stuffed with spiced beef, beans, rice, cheese, and salsa roja.",
+    "image": "https://th.bing.com/th/id/OSK.76c1d0fc8ddb465ac3511870d71b76d9?w=80&h=80&c=7&o=6&cb=thwsc4&pid=SANGAM",
+    "category": "mexican",
+    "price": 10.0
+  },
+  {
+    "_id": 4,
+    "name": "Honey Walnut Shrimp",
+    "recipe": "Crispy shrimp coated in sweet mayo sauce with candied walnuts.",
+    "image": "https://tse2.mm.bing.net/th/id/OIP.v-bNdw5o3LYgn4GRVUk5pgHaEK?r=0&pid=ImgDet&w=182&h=102&c=7&o=7&rm=3",
+    "category": "chinese",
+    "price": 15.75
+  },
+  {
+    "_id": 5,
+    "name": "General Tso’s Chicken",
+    "recipe": "Deep-fried chicken chunks tossed in tangy-sweet sauce with sesame and broccoli.",
+    "image": "https://tse4.mm.bing.net/th/id/OIP.yUH69coJqitXgaanAhlO9wHaHZ?r=0&pid=ImgDet&w=182&h=182&c=7&o=7&rm=3",
+    "category": "chinese",
+    "price": 13.25
+  },
+  {
+    "_id": 6,
+    "name": "Clam Chowder Bread Bowl",
+    "recipe": "Creamy New England-style clam chowder served in a warm sourdough bread bowl.",
+    "image": "https://images.immediate.co.uk/production/volatile/sites/30/2021/07/Roast-seafood-dish-b585388.jpg",
+    "category": "seafood",
+    "price": 14.0
+  },
+  {
+    "_id": 7,
+    "name": "BBQ Bacon Cheeseburger",
+    "recipe": "Angus beef patty, cheddar, crispy bacon, BBQ sauce, and onion rings.",
+    "image": "https://tse2.mm.bing.net/th/id/OIP._xQVtsX-7PfUSv0tFWUP4AHaEK?r=0&pid=ImgDet&w=182&h=102&c=7&o=7&rm=3",
+    "category": "american",
+    "price": 11.99
+  },
+  {
+    "_id": 8,
+    "name": "Lobster Roll",
+    "recipe": "Chunks of fresh lobster in mayo, served in a buttered New England roll.",
+    "image": "https://tse2.mm.bing.net/th/id/OIP.IpHxlQf9B8zguDPwZy_7nAHaEk?r=0&pid=ImgDet&w=182&h=112&c=7&o=7&rm=3",
+    "category": "seafood",
+    "price": 21.5
+  },
+  {
+    "_id": 9,
+    "name": "Orange Chicken",
+    "recipe": "Crispy chicken tossed in zesty orange glaze with steamed broccoli.",
+    "image": "https://tse3.mm.bing.net/th/id/OIP.u9TztmZ1fhtNCK3RBsv9rQHaHa?r=0&pid=ImgDet&w=182&h=182&c=7&o=7&rm=3",
+    "category": "chinese",
+    "price": 13.5
+  },
+  {
+    "_id": 10,
+    "name": "Street Corn Elote Bowl",
+    "recipe": "Fire-roasted corn, cotija cheese, chili powder, lime, and chipotle crema.",
+    "image": "https://images.chinahighlights.com/allpicture/2021/12/71879439c9ef4d0da835efb6_cut_600x550_299_1740591429.jpg",
+    "category": "mexican",
+    "price": 9.25
+  },
+  {
+    "_id": 11,
+    "name": "Grilled Salmon Plate",
+    "recipe": "Fresh salmon filet grilled and served with roasted vegetables and lemon.",
+    "image": "https://tse1.mm.bing.net/th/id/OIP.XTNOpVrjM9OBOCLn7ZyoTgHaE8?r=0&pid=ImgDet&w=182&h=121&c=7&o=7&rm=3",
+    "category": "seafood",
+    "price": 19.75
+  },
+  {
+    "_id": 12,
+    "name": "Classic Mac & Cheese",
+    "recipe": "Elbow pasta in creamy cheddar sauce, topped with crispy breadcrumbs.",
+    "image": "https://www.brugadabar.com/wp-content/uploads/2024/01/Traditional-American-Dish.jpg",
+    "category": "american",
+    "price": 8.99
+  },
+  {
+    "_id": 13,
+    "name": "Fried Chicken & Waffles",
+    "recipe": "Crispy fried chicken atop fluffy waffles with syrup and butter.",
+    "image": "https://tse2.mm.bing.net/th/id/OIP.d1IHaU610nURXHf0MTCp5QHaEK?r=0&pid=ImgDet&w=182&h=102&c=7&o=7&rm=3",
+    "category": "american",
+    "price": 14.25
+  },
+  {
+    "_id": "14",
+    "name": "Grilled Lobster Special",
+    "recipe": "Fresh Atlantic lobster grilled to perfection, served with garlic butter.",
+    "category": "offered",
+    "price": 29.99,
+    "image": "https://tse1.mm.bing.net/th/id/OIP.nNUy6s7gMYFLcGImq1wfvwHaE7?r=0&pid=ImgDet&w=60&h=60&c=7&rs=1&o=7&rm=3"
+  },
+  {
+    "_id": "15",
+    "name": "BBQ Pulled Pork Sandwich Combo",
+    "recipe": "Slow-cooked pulled pork on a brioche bun with coleslaw and fries.",
+    "category": "offered",
+    "price": 13.99,
+    "image": "https://tse3.mm.bing.net/th/id/OIP.1-rAJ_aquh3Ai2HyZcf5sAHaFj?r=0&pid=ImgDet&w=182&h=136&c=7&o=7&rm=3"
+  },
+  {
+    "_id": "16",
+    "name": "Street Taco Fiesta Pack",
+    "recipe": "Trio of street tacos with chicken, beef, and shrimp. Comes with chips & salsa.",
+    "category": "offered",
+    "price": 11.99,
+    "image": "https://th.bing.com/th/id/OIP.4dqkSOL9uKtG18FsCWvKPQHaE6?w=270&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+  },
+  {
+    "_id": "17",
+    "name": "Hibiscus Iced Tea",
+    "recipe": "Freshly brewed hibiscus petals with citrus and a hint of mint.",
+    "category": "drinks",
+    "price": 3.5,
+    "image": "https://tse2.mm.bing.net/th/id/OIP.Os5Uuy65JV0ParAclK4ycAHaFj?r=0&pid=ImgDet&w=182&h=136&c=7&o=7&rm=3"
+  },
+  {
+    "_id": "18",
+    "name": "Classic Margarita",
+    "recipe": "Tequila, triple sec, and lime juice served over ice with salt rim.",
+    "category": "drinks",
+    "price": 7.5,
+    "image": "https://th.bing.com/th/id/OIP.7_R0Fu0zPnVcmLfW7YXj7QHaFb?w=238&h=180&c=7&r=0&o=5&pid=1.7"
+  },
+  {
+    "_id": "19",
+    "name": "Bubble Milk Tea",
+    "recipe": "Black milk tea with tapioca pearls, served cold.",
+    "category": "drinks",
+    "price": 4.99,
+    "image": "https://th.bing.com/th/id/OIP.uGd9dUubv7GPS3pp7JLUnwHaLH?w=115&h=180&c=7&r=0&o=5&pid=1.7"
+  }
+]
